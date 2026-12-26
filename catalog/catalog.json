@@ -20,6 +20,104 @@
       "description": "YouTube for Tizen, built for Tizen 5.0 televisions",
       "packageId": "tUb3Xq7L50",
       "source": { "type": "github", "ref": "SushyDev/tizen-youtube", "asset": "tizen-5.0" }
+    },
+    {
+      "id": "five-letters",
+      "name": "Five Letters",
+      "description": "Guess the five-letter word in six tries with the TV remote: a daily word, free play and hints. English/Russian UI.",
+      "packageId": "org.duntik.tvfiveletters",
+      "source": { "type": "github", "ref": "duntik/tizen_game_5letters", "asset": ".tpk" }
+    },
+    {
+      "id": "hat",
+      "name": "Hat Game",
+      "description": "Team word game: Hat Game, Charades and Alias. Play with the remote, or use phones as controllers (QR code, no app). English/Russian UI.",
+      "packageId": "org.duntik.tvhat",
+      "source": { "type": "github", "ref": "duntik/tizen_game_hat", "asset": ".tpk" }
+    },
+    {
+      "id": "doodle-party",
+      "name": "Doodle Party",
+      "description": "Drawing party game: draw on your phone, everyone guesses on the TV. Guess the Drawing and Telephone; phones join by QR code. English/Russian UI.",
+      "packageId": "org.duntik.tvrisovalka",
+      "source": { "type": "github", "ref": "duntik/tizen_game_doodle", "asset": ".tpk" }
+    },
+    {
+      "id": "party-quiz",
+      "name": "Quiz",
+      "description": "Party quiz for the TV: phones are the answer buttons, ten kinds of rounds, a one-remote mode and a daily ten. English/Russian UI.",
+      "packageId": "org.duntik.tvquiz",
+      "source": { "type": "github", "ref": "duntik/tizen_game_quiz", "asset": ".tpk" }
+    },
+    {
+      "id": "quiz-board",
+      "name": "Quiz Board",
+      "description": "Buzzer quiz with a board of themes and prices: phones are the buzzers, a host judges the answers, auction and final. English/Russian UI.",
+      "packageId": "org.duntik.tvsvoya",
+      "source": { "type": "github", "ref": "duntik/tizen_game_quizboard", "asset": ".tpk" }
+    },
+    {
+      "id": "spy",
+      "name": "Spy",
+      "description": "Party game for 3–12 players: everyone knows the secret place except the spy. Phones are the cards (scan a QR, no app). English/Russian UI.",
+      "packageId": "org.duntik.tvspy",
+      "source": { "type": "github", "ref": "duntik/tizen_game_spy", "asset": ".tpk" }
+    },
+    {
+      "id": "codewords",
+      "name": "Codewords",
+      "description": "Word-association game for two teams, 4–24 players: captains give clues from their phones (QR, no app). English/Russian UI.",
+      "packageId": "org.duntik.tvcodenames",
+      "source": { "type": "github", "ref": "duntik/tizen_game_codewords", "asset": ".tpk" }
+    },
+    {
+      "id": "mafia",
+      "name": "Mafia",
+      "description": "Mafia party game for 5 to 16 players: the TV hosts and narrates, secret roles and night moves are on each player's phone via a QR code. English/Russian UI.",
+      "packageId": "org.duntik.tvmafia",
+      "source": { "type": "github", "ref": "duntik/tizen_game_mafia", "asset": ".tpk" }
+    },
+    {
+      "id": "same-wavelength",
+      "name": "Same Wavelength",
+      "description": "Team guessing game on a spectrum: one player gives a clue, the team turns the needle on the TV. Two teams or co-op, remote or phones via a QR code. English/Russian UI.",
+      "packageId": "org.duntik.tvwavelength",
+      "source": { "type": "github", "ref": "duntik/tizen_game_wavelength", "asset": ".tpk" }
+    },
+    {
+      "id": "geo",
+      "name": "Geo",
+      "description": "Geography quiz for the family: flags, outlines, capitals and the world map. English/Russian UI; play with the remote or answer on phones via a QR code.",
+      "packageId": "org.duntik.tvgeo",
+      "source": { "type": "github", "ref": "duntik/tizen_game_geo", "asset": ".tpk" }
+    },
+    {
+      "id": "timeline",
+      "name": "Timeline",
+      "description": "Family party game: put history, inventions, space, film and music events in order on one timeline. English/Russian UI; play with the remote or on phones via a QR code.",
+      "packageId": "org.duntik.tvtimeline",
+      "source": { "type": "github", "ref": "duntik/tizen_game_timeline", "asset": ".tpk" }
+    },
+    {
+      "id": "who-am-i",
+      "name": "Who Am I?",
+      "description": "Forehead guessing game for 2–12 players: your phone shows a name everyone sees but you. Phones join by QR, no app. English/Russian UI.",
+      "packageId": "org.duntik.tvwhoami",
+      "source": { "type": "github", "ref": "duntik/tizen_game_whoami", "asset": ".tpk" }
+    },
+    {
+      "id": "baloney",
+      "name": "Baloney",
+      "description": "Bluffing quiz for 3 to 8 players: type a believable fake answer on your phone via a QR code, then find the true one; plus a daily paper for the remote alone. English/Russian UI.",
+      "packageId": "org.duntik.tvbrekhnya",
+      "source": { "type": "github", "ref": "duntik/tizen_game_baloney", "asset": ".tpk" }
+    },
+    {
+      "id": "higher-or-lower",
+      "name": "Higher or Lower",
+      "description": "Family quiz: is the hidden number higher or lower? Mountains, rivers, cities, films and more. English/Russian UI; play with the remote or on phones via a QR code.",
+      "packageId": "org.duntik.tvhigherlower",
+      "source": { "type": "github", "ref": "duntik/tizen_game_higherlower", "asset": ".tpk" }
     }
   ]
 }
